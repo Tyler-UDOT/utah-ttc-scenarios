@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "community-layton-business-access",
+  "title": "Layton Commercial Strip — Business Access & Bike Lane Closure",
+  "author": "UDOT Training Staff",
+  "track": "tct",
+  "creationType": "setup",
+  "examOnly": false,
+  "encrypted": false,
+  "speedMph": 45,
+  "createdAt": "2026-12-26T19:00:00.000Z",
+  "payload": {
+    "id": "community-layton-business-access",
+    "title": "Layton Commercial Strip — Business Access & Bike Lane Closure",
+    "author": "UDOT Training Staff",
+    "track": "tct",
+    "creationType": "setup",
+    "examOnly": false,
+    "briefing": "Recreate the instructor's 45 mph commercial arterial lane closure. Close the impacted bike lane with cyclist alternatives and maintain BUSINESS ACCESS OPEN signage for the commercial driveway.",
+    "corridor": {
+      "id": "community-layton-biz",
+      "name": "Layton Commercial Strip (45 mph)",
+      "biome": "downtown",
+      "speedMph": 45,
+      "startStationFt": 0,
+      "endStationFt": 3600,
+      "lanesPerDirection": 2,
+      "laneWidthFt": 12,
+      "shoulderWidthFt": 6,
+      "medianType": "twltl",
+      "medianWidthFt": 12,
+      "hasBikeLane": true,
+      "hasSidewalk": true,
+      "workSpaceStartStationFt": 2850,
+      "workSpaceEndStationFt": 3200,
+      "closedLaneLateralRange": [18, 30],
+      "driveways": [
+        {
+          "id": "dw-commercial-1",
+          "stationFt": 2980,
+          "side": "right",
+          "widthFt": 30,
+          "label": "BUSINESS ACCESS"
+        }
+      ]
+    },
+    "grading": {
+      "id": "community-layton-business-access",
+      "speedMph": 45,
+      "roadClass": "urban_high",
+      "laneWidthFt": 12,
+      "taperType": "merging",
+      "isTwoLaneFlagger": false,
+      "isNight": false,
+      "taperStartStationFt": 1950,
+      "workSpaceStartStationFt": 2850,
+      "workSpaceEndStationFt": 3200,
+      "closedLaneLateralRange": [18, 30],
+      "requiresArrowBoard": true,
+      "bikeLaneImpacted": true,
+      "hasBusinessAccess": true
+    },
+    "initialLayout": {
+      "signs": [],
+      "arrays": [],
+      "arrowBoards": [],
+      "flaggers": [],
+      "vehicles": [
+        { "id": "tma-1", "kind": "tma_shadow", "stationFt": 2820, "lateralFt": 24 }
+      ],
+      "utilityGuards": [],
+      "tempRamps": []
+    },
+    "instructorSolution": {
+      "signs": [
+        { "id": "sol-c", "code": "W20-1", "slot": "C", "stationFt": 900, "lateralFt": 46, "facing": "approaching" },
+        { "id": "sol-b", "code": "W20-5", "slot": "B", "stationFt": 1250, "lateralFt": 46, "facing": "approaching" },
+        { "id": "sol-a", "code": "W4-2", "slot": "A", "stationFt": 1600, "lateralFt": 46, "facing": "approaching" },
+        { "id": "sol-bike-1", "code": "W20-5B", "slot": "BIKE", "stationFt": 1810, "lateralFt": 46, "facing": "approaching" },
+        { "id": "sol-bike-2", "code": "R4-11", "slot": "BIKE", "stationFt": 1900, "lateralFt": 46, "facing": "approaching" },
+        { "id": "sol-biz-1", "code": "G20-5", "stationFt": 2920, "lateralFt": 46, "facing": "approaching" }
+      ],
+      "arrays": [
+        {
+          "id": "sol-taper",
+          "deviceKind": "drum",
+          "runType": "merging_taper",
+          "startStationFt": 1950,
+          "startLateralFt": 36,
+          "endLateralFt": 18,
+          "count": 15,
+          "spacingFt": 40
+        },
+        {
+          "id": "sol-tangent",
+          "deviceKind": "drum",
+          "runType": "tangent",
+          "startStationFt": 2510,
+          "startLateralFt": 18,
+          "endLateralFt": 18,
+          "count": 15,
+          "spacingFt": 50
+        }
+      ],
+      "arrowBoards": [
+        { "id": "sol-ab", "stationFt": 1950, "lateralFt": 46, "mode": "left_arrow" }
+      ],
+      "flaggers": [],
+      "vehicles": [
+        { "id": "tma-1", "kind": "tma_shadow", "stationFt": 2820, "lateralFt": 24 }
+      ],
+      "utilityGuards": [],
+      "tempRamps": []
+    }
+  }
+}
